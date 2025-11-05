@@ -1,0 +1,239 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+h1{
+    font-family: Arial, Helvetica, sans-serif;
+    padding-left: 60px;
+    padding-bottom: 30px;
+    padding-top: 20px;
+    font-weight: bolder;
+    
+   
+}
+
+.username{
+    padding-bottom: 20px;
+   
+}
+
+.username input{
+    height: 30px;
+    width: 350px;
+    outline: none;
+    border: 1px solid black;
+    border-radius: 10px;
+    padding-left: 5px;
+    
+}
+
+.email{
+    padding-top: 20px;
+}
+
+.email input{
+    height: 30px;
+    width: 350px;
+    border: 1px solid black;
+    border-radius: 10px;
+    padding-left: 5px;
+
+}
+
+.password{
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.password input{
+    height: 30px;
+    width: 350px;
+    border: 1px solid black;
+    border-radius: 10px;
+    padding-left: 5px;
+
+}
+
+.browse{
+    display: flex;
+    gap: 200px;
+}
+
+.browse button{
+    width: 80px;
+    height: 30px;
+    border-radius: 8px;
+    background-color: green;
+    color: white;
+    border: none;
+     cursor: pointer;
+}
+
+.browse :hover{
+    background-color: rgb(79, 119, 39);
+}
+.register{
+    padding-bottom: 20px;
+}
+
+.register button{
+    height: 30px;
+    width: 330px;
+    border-radius: 30px;
+    border: none;
+    background-color: green;
+    color: white;
+    cursor: pointer;
+}
+
+.register :hover{
+    background-color:rgb(70, 131, 9)
+}
+
+.login{
+    padding-bottom: 10px;
+}
+
+.login p{
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.login button{
+    border: none;
+    background-color: transparent;
+    
+}
+
+.login{
+    display: flex;
+    gap: 10px;
+    justify-content: center;  
+}
+
+.login :hover{
+    color: blue;
+    
+}
+
+.or{
+    padding-bottom: 15px;
+    font-family: Arial, Helvetica, sans-serif; 
+    text-align: center;
+    
+}
+
+.sign button{
+    width: 250px;
+    height: 25px;
+    border-radius: 30px;
+    margin-left: 50px;
+   padding-bottom: 0px;
+   display: flex;
+   gap: 50px;
+   background-color: transparent;
+   margin-bottom: 20px; 
+}
+.sign{
+   
+}
+.sign button:hover{
+    background-color: rgb(45, 167, 100);
+}
+
+.back{
+    padding-top: 40px;
+    color: green;
+    font-weight: bold;
+    text-decoration:none;
+    margin-left: 120px;
+    
+    
+}
+
+.border{
+
+    width:380px;
+    height: 400px;    
+}
+
+.sign i{
+    padding-bottom: 10px;
+    padding-top: 5px;
+    padding-left: 10px;
+    
+}
+.img{
+    width: 380px;
+    height:400px;
+    border-top-right-radius: 260px;   
+}
+
+.container{
+    display: flex;
+    gap: 30px;
+    box-shadow: 2px 2px 20px black;
+     width: 800px;
+     height: 400px;
+}
+
+
+
+/*body{
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+    background-image: url(images/ss.jpg);
+    backdrop-filter: blur(40px);
+}
+*/
+.maincontainer{
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+}
+@media(max-width: 400px){
+    .container{
+    display: block;
+    width: 800px;
+     height: 700px;
+}
+
+    .img{
+    width: 300px;
+    height:300px;
+    border-top-right-radius: 260px;  
+    } 
+.border{
+
+    width:380px;
+    height: 400px;  
+}
+
+.border{
+
+    padding-left: 20px;
+}
+
+}
+@media(min-width:401px) and (max-width:500px){
+
+.container{
+    display: block;
+    width: 10000px;
+     height: 10000px;
+}
+
+    .img{
+    width: 400px;
+    height:300px;
+    border-top-right-radius: 260px;  
+    } 
+
+.border{
+
+    padding-left: 50px;
+}
+}

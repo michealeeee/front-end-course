@@ -1,0 +1,141 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+h1{
+    padding-bottom: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.label{
+    font-family: Arial, Helvetica, sans-serif;
+    padding-bottom: 10px;
+}
+.email{
+    padding-top: 10px;
+    display: flex;
+    gap: 40px;
+    background-color: transparent;
+    border-bottom: 1px solid black;
+    width: 220px;
+}
+.email input{
+    border: none;
+    outline: none;
+    padding-bottom: 10px;
+    
+}
+.email i{
+    font-size: 10px;
+    padding-top: 5px;
+}
+.password{
+    padding-bottom: 10px;
+    display: flex;
+    gap: 40px;
+    background-color: transparent;
+    width: 220px;
+     border-bottom: 1px solid black;
+     
+    
+}
+.password input{
+    border: none;
+    outline: none;
+    padding-top: 10px;
+    
+}
+.password i{
+    font-size: 10px;
+    padding-top: 7px;
+}
+
+.message input{
+    border: 1px solid black;
+    height: 150px;
+    width: 300px;
+    outline: none;
+}
+.message input::placeholder{
+    color: black;
+    position: absolute;
+    top: 0;
+    left: 0;
+    margin: 10px;
+}
+.forget{
+    padding-top: 20px;
+    
+}
+.checkbox{
+    display: flex;
+    gap: 10px;
+    padding-top: 15px;
+}
+.joinus button{
+    width: 300px;
+    height: 30px;
+    background-color: black;
+    color: white;
+}
+.checkbox{
+    padding-top: 5px;
+    display: flex;
+    gap: 10px;
+}
+.joinus p{
+    padding-top: 10px;
+}
+
+.signup button{
+    width: 200px;
+    height: 30px;
+    margin-top: 10px;
+    background-color: transparent;
+    border: 1px solid;
+    display: flex;
+    gap: 10px;
+    padding-top: 5px;
+    width: 300px;
+    justify-content: center;
+}
+.checkbox label{
+    padding-bottom: 15px;
+}
+.divider{
+    display: flex;
+    align-items: center;
+    padding: 20px;
+}
+.divider::before,
+.divider::after{
+    content: "";
+    flex:1;
+    height: 1px;
+    background-color: gray;
+}
+.work{
+    margin-left: 50px;
+}
+.apple{
+    margin-top: 20px;
+    height: 30px;
+    width: 300px;
+    background-color: black;
+    color: white; 
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    padding: 5px;
+}
+.myTextarea {
+    margin: 10px;
+    padding: 5px; /* Ensures padding doesn't hide cursor */
+    text-align: left; /* Forces left alignment */
+    vertical-align: top; /* Aligns text to the top */
+    resize: vertical; /* Allows vertical resizing if needed */
+}
+body {
+    margin: 0;
+    padding: 0;
+    height: 100%; /* Prevents unwanted scrolling */
+}
